@@ -1,0 +1,27 @@
+{
+	"$schema": "http://www.lavishsoft.com/schema/lgui2Package.json",
+	"elements": [
+		{
+			"type": "window",
+			"name": "SDC_Master_UI",
+			"title": "SDC Master",
+			"width": 200,
+			"height": 100,
+			"content": {
+				"type": "button",
+				"name": "PauseButton",
+				"width": 100,
+				"height": 30,
+				"horizontalAlignment": "center",
+				"verticalAlignment": "center",
+				"content": "Pause/Resume",
+				"eventHandlers": {
+					"onPress": {
+						"type": "code",
+						"code": "Script[SDC_Master]:Pause"
+					}
+				}
+			}
+		}
+	]
+}
